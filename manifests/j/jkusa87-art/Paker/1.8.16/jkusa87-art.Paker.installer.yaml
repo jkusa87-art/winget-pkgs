@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: jkusa87-art.Paker
+PackageVersion: 1.8.16
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+FileExtensions:
+- 7z
+- arj
+- bz2
+- gz
+- lz
+- rar
+- tar
+- tgz
+- xz
+- zip
+- zipx
+- zst
+ProductCode: Paker
+ReleaseDate: "2026-12-18"
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/jkusa87-art/Paker/releases/download/v1.8.16/Paker-Setup-1.8.16.exe
+  InstallerSha256: C6432D180508F95200586351E0E870E0F21FD615A93D9F2C881B2ECAADC8C40F
+ManifestType: installer
+ManifestVersion: 1.28.0
